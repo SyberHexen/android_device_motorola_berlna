@@ -231,6 +231,7 @@
     <!-- Multimode Voice2 end-->
 
     <ctl name="SEN_MI2S_RX_VI_FB_MUX" value="ZERO" />
+    <ctl name="aw882xx_profile_switch" value="Music" />
 
     <!-- Voice external ec. reference -->
     <ctl name="VOC_EXT_EC MUX" value="NONE" />
@@ -1305,6 +1306,7 @@
 
     <path name="audio-playback-voip speaker">
         <ctl name="SEN_MI2S_RX Audio Mixer MultiMedia10" value="1" />
+        <ctl name="aw882xx_profile_switch" value="Voice" />
     </path>
 
     <path name="audio-playback-voip headphones">
@@ -1985,6 +1987,7 @@
 
     <path name="voice-speaker">
         <path name="speaker-mono" />
+        <ctl name="aw882xx_profile_switch" value="Voice" />
     </path>
 
     <path name="voice-speaker-mic">
